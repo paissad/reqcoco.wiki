@@ -1,6 +1,7 @@
 # Configuration
 ReqCoCo can be used either executing 'runner' or the Maven plugin.
 Both options relies on the configuration file reqcoco.properties and some options to pass to the runner or Maven plugin.
+Here is a [reqcoco.properties sample](https://raw.githubusercontent.com/paissad/reqcoco/develop/reqcoco-runner/src/test/resources/config/reqcoco.properties)
 
 # How to declare a requirement
 

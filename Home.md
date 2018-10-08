@@ -34,6 +34,8 @@ Requirements must be declared in either:
  - A simple plain text file (whatever the format, .txt, .xml, .html, .java, .json, ...)
  - A Microsoft Word (.docx) file
  - A Microsoft Excel (.xslx) file
+ - Redmine
+ - Github
 
 # How to declare the status of a requirement for source or test code
  * Source Code --> @ReqSourceCode (key = "value", ...)

@@ -8,7 +8,7 @@ Here is a [reqcoco.properties sample](https://raw.githubusercontent.com/paissad/
 Requirements should be declared by using the tag @Req(....)
 Here is the syntax:
 
-`@Req(key1 = "value1", "key2 = "value2", ...)`
+`@Req(key1 = "value1", key2 = "value2", ...)`
 
 Here is the possible keys:
 

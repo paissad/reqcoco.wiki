@@ -19,6 +19,7 @@ Here is the possible keys:
 | version | Recommended | N/A | The version to which this requirement belongs to |
 | revision | Recommended | | The revision of the requiement |
 | summary | Recommended | | Short description of the requirement |
+| link | Optional | | Link to some documentation related to the requirement |
 
 Example:
 

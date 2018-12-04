@@ -39,7 +39,7 @@ Requirements must be declared in either:
 
 # How to declare the status of a requirement for source or test code
  * Source Code --> @ReqSourceCode (key = "value", ...)
- * Test Code --> @ReqSourceCode (key = "value", ...)
+ * Test Code --> @ReqTestCode (key = "value", ...)
 
 Possible values are:
 
